@@ -125,6 +125,11 @@ export default function GGXTeams() {
                   {t('ggx:germany')}
                 </Link>
               </li>
+                      <li className={styles.teamGridItem}>
+                <Link className={styles.teamCard} href="https://makerworld.com/en/models/3729820-tabletop-football-polish-clubs-ekstraklasa" target="_blank" rel="noopener noreferrer">
+                  {t('ggx:poland')}
+                </Link>
+              </li>
             </ul>
             <h4>NATIONAL TEAMS</h4>
             <ul className={styles.teamGrid}>
