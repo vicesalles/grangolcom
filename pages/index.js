@@ -54,19 +54,27 @@ export default function Home() {
       <TopNavbar />      
       <main className={styles.main}>
         <Image
-                    className={styles.logoPrincipal}
+                    className={`${styles.logoPrincipal} ${styles.logoPrincipalHome}`}
                     src="/img/grangol.svg"
-                    width={600}                    
-                    height={200}
-                    alt="{t('mainTitle')}"
+                    width={840}
+                    height={280}
+                    alt="Gran Gol"
                 />
-        <h1 className={styles.titolPrincipal}>{t('mainTitle')}</h1>
-        <h2  className={styles.subtitolPrincipal}>{t('mainSubtitle')}</h2>
-        <h3><FaHeart fontSize={100} color={'red'} /> <IoMdFootball fontSize={100} /></h3>
-        <a className={styles.ctaPrimary} href={t('shareNewsletter')} target='_blank' rel="noopener noreferrer">{t('joinTheClub')}</a> 
+        <h1 className={`${styles.titolPrincipal} ${styles.titolPrincipalHome}`}>{t('mainTitle')}</h1>
+        <div className={styles.punchlines}>
+          <span>{t('homePunchline1')}</span>
+          <span>{t('homePunchline2')}</span>
+          <span className={styles.punchlineAccent}>{t('homePunchline3')}</span>
+        </div>
+        <p className={styles.tagline}>{t('homeTagline')}</p>
+        <h2 className={`${styles.subtitolPrincipal} ${styles.subtitolPrincipalHome}`}>{t('mainSubtitle')}</h2>
+        <div className={styles.iconesHome} aria-hidden="true">
+          <FaHeart fontSize={40} color={'red'} /> <IoMdFootball fontSize={40} />
+        </div>
+        <a className={styles.ctaPrimary} href={t('shareNewsletter')} target='_blank' rel="noopener noreferrer">{t('joinTheClub')}</a>
       </main>
       <div className={styles.botoneraContainer}>        
-        <Link className={styles.newsletter} href="/articles/">{t('common:devLog')}</Link> <Link className={styles.newsletter} href="/ggx/">{t('ggx:GGxEljocDeTaula')}</Link>  <Link className={styles.newsletter} href="/stats/">{t('common:footballStats')}</Link> 
+        <Link className={styles.newsletter} href="/articles/">{t('common:devLog')}</Link> <Link className={styles.newsletter} href="/ggx/">{t('ggx:GGxEljocDeTaula')}</Link>
       </div>   
       <Footer />
     </div>

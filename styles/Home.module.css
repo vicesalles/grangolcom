@@ -177,6 +177,22 @@
   font-size: 1.5em;
 }
 
+.tagline{
+  font-size: 1.35rem;
+  color: #333;
+  max-width: 640px;
+  text-align: center;
+  line-height: 1.4;
+  margin: 0.9rem 0 0;
+  padding: 0 1rem;
+}
+
+@media (max-width: 600px) {
+  .tagline {
+    font-size: 1.15rem;
+  }
+}
+
 .supportContainer{
   margin-top: 2em;
   margin-bottom: 2em;
@@ -223,10 +239,16 @@
 }
 
 .logoPrincipal{
-  width: 70%;
+  width: 50%;
   max-width: 600px;
   height: auto;
 
+}
+
+.logoPrincipalHome{
+  width: 45%;
+  max-width: 340px;
+  margin-bottom: 18px;
 }
 
 .landingHighlight {
@@ -334,5 +356,52 @@
   .landingNarrow {
     max-width: 100%;
     line-height: 1.5;
+  }
+}
+
+.titolPrincipalHome{
+  font-size: 2em;
+}
+
+.punchlines{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1.2rem;
+  font-family: var(--font-heading);
+  font-size: 3.2em;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.punchlines span{
+  display: block;
+}
+
+.punchlineAccent{
+  color: #268b07;
+  font-size: 1.8em;
+}
+
+.subtitolPrincipalHome{
+  font-size: 1rem;
+  font-weight: normal;
+  color: #333;
+  margin-top: 1.1rem;
+}
+
+.iconesHome{
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .titolPrincipalHome {
+    font-size: 1.4em;
+  }
+  .punchlines {
+    font-size: 2.1em;
+    margin-top: 0.9rem;
   }
 }

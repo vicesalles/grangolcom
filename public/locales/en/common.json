@@ -1,8 +1,12 @@
 {
     "home":"Home",
         "devLog":"Development blog",
-    "mainTitle":"card-driven football",
+    "mainTitle":"Football in Cards",
     "mainSubtitle":"Available on Steam soon",
+    "homeTagline":"Gran Gol is a card-driven football game for PC",
+    "homePunchline1":"Get ready for cruel defeats.",
+    "homePunchline2":"Get ready for epic wins.",
+    "homePunchline3":"Get ready for football.",
     "footballBooks": "Football books",
     "footballStats": "Football stats",
     "footballGames": "Football games",
