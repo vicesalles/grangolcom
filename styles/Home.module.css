@@ -247,8 +247,7 @@
 
 .logoPrincipalHome{
   width: 45%;
-  max-width: 340px;
-  margin-bottom: 18px;
+  max-width: 340px;  
 }
 
 .landingHighlight {
@@ -275,7 +274,7 @@
   background-color: black;
   padding: 1em 2.5em;
   font-size: 1.25rem;
-  margin-top: 1.75rem;
+  margin-top: 8rem;
   margin-bottom: 0.25rem;
   display: inline-block;
   text-align: center;
@@ -367,7 +366,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-top: 1.2rem;
+  margin-top: 1.4rem;
+  margin-bottom: 2.8rem;
   font-family: var(--font-heading);
   font-size: 3.2em;
   line-height: 1.2;
