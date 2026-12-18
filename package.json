@@ -9,11 +9,12 @@
   "packageManager": "pnpm@11.20.0",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/sync-clubs.js && next build",
     "postbuild": "node scripts/generate-sitemap.js",
     "start": "next start"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.4.0",
     "@next/third-parties": "15.5.3",
     "@react-icons/all-files": "^4.1.0",
     "@vercel/analytics": "^1.5.0",

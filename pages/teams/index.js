@@ -47,10 +47,14 @@ export default function TeamsPage({ teams }) {
         <h2>{t('benvingutsLligaGranGol')}</h2>
         <p>{t('textHistoriaGranGol')}</p>
         <h2>{t('equips')}</h2> 
-        <ul>
+        <ul className={styles.teamsGrid}>
           {teams.map((team) => (
-            <li key={team.slug}>
-              <Link href={`/teams/${team.slug}`}>
+            <li key={team.slug} className={styles.teamGridItem}>
+              <Link
+                href={`/teams/${team.slug}`}
+                className={`${styles.teamCard} ${styles.teamCardUniform}`}
+                style={{ backgroundColor: team.colors.tagBg, color: team.colors.tagText }}
+              >
                 {t(team.nameKey)}
               </Link>
             </li>
@@ -60,9 +64,7 @@ export default function TeamsPage({ teams }) {
       </div>
       
     </main>
-      <div className={styles.textMenu}>
-        <Link href="/ggx">GGx</Link> | <Link href="/stats">{t('footballStats')}</Link> | <Link href="/games">{t('footballGames')}</Link>
-      </div>
+     
       <Footer />
     </div>);
 }

@@ -1,18 +1,25 @@
-// /pages/api/teams/index.js
-const teams = [
-  { slug: "vapor", name: "CE El Vapor" },
-  { slug: "olivera", name: "CF Olivera" },
-  { slug: "miner", name: "Atl. Miner" },
-  { slug: "victoria", name: "FC Victòria" },
-  { slug: "pescador", name: "CF Pescador" },
-  { slug: "nautic", name: "Club Nàutic"},
-  { slug: "nou_vapor", name: "CE Nou Vapor"},
-  { slug: "guilla", name: "La Guilla Club de Futbol"},
-  { slug: "politecnic", name: "Club Esportiu de l'Institut Politècnic"},
-  { slug: "dos_fars", name: "Dos Fars Club Esportiu"},
-];
+import fs from 'fs';
+import path from 'path';
+
+import { getAllTeamsByLocale } from '../../../lib/teams';
+
+function loadClubNames(locale) {
+  try {
+    return JSON.parse(
+      fs.readFileSync(path.join(process.cwd(), 'public', 'locales', locale, 'teams.json'), 'utf8')
+    );
+  } catch {
+    return {};
+  }
+}
 
 export default function handler(req, res) {
-  // Return both slug and name for each team
+  const locale = req.query.locale || 'en';
+  const names = loadClubNames(locale);
+  const teams = getAllTeamsByLocale(locale).map((team) => ({
+    slug: team.slug,
+    name: names[`${team.slug}_name`] || '',
+  }));
+
   res.status(200).json(teams);
 }

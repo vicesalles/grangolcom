@@ -74,7 +74,7 @@ export default function Home() {
         <a className={styles.ctaPrimary} href={t('shareNewsletter')} target='_blank' rel="noopener noreferrer">{t('joinTheClub')}</a>
       </main>
       <div className={styles.botoneraContainer}>        
-        <Link className={styles.newsletter} href="/articles/">{t('common:devLog')}</Link> <Link className={styles.newsletter} href="/ggx/">{t('ggx:GGxEljocDeTaula')}</Link>
+        <Link className={styles.newsletter} href="/teams/">{t('common:equipsGranGol')}</Link> <Link className={styles.newsletter} href="/articles/">{t('common:devLog')}</Link> <Link className={styles.newsletter} href="/ggx/">{t('ggx:GGxEljocDeTaula')}</Link>
       </div>   
       <Footer />
     </div>

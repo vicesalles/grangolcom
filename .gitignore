@@ -46,3 +46,10 @@ yarn-error.log*
 # logs
 ./debug.log
 
+# Raw team assets (process with scripts/process-team-assets.js, never commit/serve)
+/raw-assets/
+public/3d/**/*.fbx
+public/img/teams/**/*.png
+public/img/teams/**/*.jpg
+public/img/teams/**/*.jpeg
+

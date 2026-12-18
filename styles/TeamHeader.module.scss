@@ -8,18 +8,17 @@
   justify-content: center;
 }
 
-.teamBadge {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.scoreboardTag {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: transparent;
   font-family: var(--font-heading);
-  font-size: 2.2rem;
+  font-size: 1.1rem;
   font-weight: bold;
-  margin-bottom: 1rem;
-  border: 3px solid currentColor;
+  letter-spacing: 2px;
 }
 
 .teamName {
@@ -36,9 +35,7 @@
     font-size: 2rem;
   }
 
-  .teamBadge {
-    width: 60px;
-    height: 60px;
-    font-size: 1.8rem;
+  .scoreboardTag {
+    font-size: 0.95rem;
   }
 }

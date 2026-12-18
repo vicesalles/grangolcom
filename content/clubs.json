@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "locales": [
+    "ca",
+    "es",
+    "en",
+    "fr",
+    "zh-CN"
+  ],
+  "clubs": [
+    {
+      "id": "miners",
+      "colors": {
+        "primary": "#FFFF00",
+        "secondary": "#000000",
+        "tertiary": "#000000",
+        "TagBackgroundColor": "#FFFF00",
+        "TagTextColor": "#000000"
+      },
+      "rivalIds": [
+        "vapor",
+        "farga"
+      ],
+      "derbyRivalIds": [
+        "vapor",
+        "farga"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Atlètic Miner",
+          "shortName": "Atlètic Miner",
+          "scoreboard": "ATM",
+          "description": "Fa més d’un segle, enginyers i administratius de les mines de carbó van fundar el club. Les mines van tancar, però Foguls encara llueix amb orgull el nom dels Miners.",
+          "topPlayers": [
+            "Otger (10) - Davanter",
+            "Gumbau (8) - Migcampista",
+            "Jana (1) - Porter"
+          ]
+        },
+        "es": {
+          "fullName": "Club Atlético Minero",
+          "shortName": "Atlético Minero",
+          "scoreboard": "ATM",
+          "description": "Hace más de un siglo, ingenieros y administrativos de las minas de carbón fundaron el club. Las minas cerraron, pero Foguls aún luce con orgullo el nombre de los Mineros.",
+          "topPlayers": [
+            "Otger (10) - Delantero",
+            "Gumbau (8) - Centrocampista",
+            "Jana (1) - Arquero"
+          ]
+        },
+        "en": {
+          "fullName": "Coalvale Athletic Club",
+          "shortName": "Coalvale Athletic",
+          "scoreboard": "COA",
+          "description": "Engineers and clerks at the coal mines founded the club over a century ago. The mines have closed, but Foguls still proudly calls its team the Miners.",
+          "topPlayers": [
+            "Otger (10) - Forward",
+            "Gumbau (8) - Midfielder",
+            "Jana (1) - Goalkeeper"
+          ]
+        },
+        "fr": {
+          "fullName": "Club Athlétique Minier",
+          "shortName": "Athlétique Minier",
+          "scoreboard": "CAM",
+          "description": "Il y a plus d’un siècle, des ingénieurs et des employés des mines de charbon ont fondé le club. Les mines ont fermé, mais Foguls porte toujours fièrement le nom des Mineurs.",
+          "topPlayers": [
+            "Otger (10) - Attaquant",
+            "Gumbau (8) - Milieu",
+            "Jana (1) - Gardien"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "矿业竞技俱乐部",
+          "shortName": "矿业竞技",
+          "scoreboard": "矿业",
+          "description": "一个多世纪前，煤矿的工程师和行政人员创办了这家俱乐部。煤矿虽已关闭，Foguls 至今仍以球队的“矿工”之名为荣。",
+          "topPlayers": [
+            "Otger (10) - 前锋",
+            "Gumbau (8) - 中场球员",
+            "Jana (1) - 门将"
+          ]
+        }
+      }
+    },
+    {
+      "id": "olivera",
+      "colors": {
+        "primary": "#636B2F",
+        "secondary": "#FFFFFF",
+        "tertiary": "#581834",
+        "TagBackgroundColor": "#636B2F",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "vilaponent"
+      ],
+      "derbyRivalIds": [
+        "vilaponent"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Olivera Futbol Club",
+          "shortName": "Olivera FC",
+          "scoreboard": "OLI",
+          "description": "En un oliverar de Planella, un mecànic gal·lès va ensenyar a jugar a futbol als nois de la cooperativa. El verd de les olives i el morat del vi són els colors del club.",
+          "topPlayers": [
+            "Jordhen (9) - Davanter",
+            "Mihai (5) - Defensa",
+            "Ziri (11) - Davanter"
+          ]
+        },
+        "es": {
+          "fullName": "Olivo Club de Fútbol",
+          "shortName": "Olivo CF",
+          "scoreboard": "OLI",
+          "description": "En un olivar de Planella, un mecánico galés enseñó a jugar al fútbol a los chicos de la cooperativa. El verde de las aceitunas y el morado del vino son los colores del club.",
+          "topPlayers": [
+            "Jordhen (9) - Delantero",
+            "Mihai (5) - Defensa",
+            "Ziri (11) - Delantero"
+          ]
+        },
+        "en": {
+          "fullName": "Greenvale Rovers",
+          "shortName": "G. Rovers",
+          "scoreboard": "GRO",
+          "description": "In an olive grove in Planella, a Welsh mechanic taught the boys from the co-op to play football. Local olives and wine gave the club its colours of green and purple.",
+          "topPlayers": [
+            "Jordhen (9) - Forward",
+            "Mihai (5) - Defender",
+            "Ziri (11) - Forward"
+          ]
+        },
+        "fr": {
+          "fullName": "Football Club Olivier",
+          "shortName": "FC Olivier",
+          "scoreboard": "FCO",
+          "description": "Dans une oliveraie de Planella, un mécanicien gallois a appris aux garçons de la coopérative à jouer au football. Le vert des olives et le violet du vin sont les couleurs du club.",
+          "topPlayers": [
+            "Jordhen (9) - Attaquant",
+            "Mihai (5) - Défenseur",
+            "Ziri (11) - Attaquant"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "绿谷足球俱乐部",
+          "shortName": "绿谷足球",
+          "scoreboard": "绿谷",
+          "description": "在 Planella 的一片橄榄林里，一位威尔士机械师教会了合作社的男孩们踢足球。俱乐部的代表色取自橄榄的绿和葡萄酒的紫。",
+          "topPlayers": [
+            "Jordhen (9) - 前锋",
+            "Mihai (5) - 后卫",
+            "Ziri (11) - 前锋"
+          ]
+        }
+      }
+    },
+    {
+      "id": "victoria",
+      "colors": {
+        "primary": "#181818",
+        "secondary": "#FFFFFF",
+        "tertiary": "#BDBDBD",
+        "TagBackgroundColor": "#181818",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "politecnic",
+        "nautic",
+        "progres",
+        "comerc"
+      ],
+      "derbyRivalIds": [
+        "politecnic",
+        "nautic",
+        "progres",
+        "comerc"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Futbol Club Victoria",
+          "shortName": "Victoria",
+          "scoreboard": "VIC",
+          "description": "Els equips de les quatre escoles de Sant Rugat es van unir per formar el Victòria. Avui és un dels favorits al títol cada temporada.",
+          "topPlayers": [
+            "Diana (10) - Davanter",
+            "Lali (1) - Porter",
+            "Ana (8) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Fútbol Club Victoria",
+          "shortName": "Victoria",
+          "scoreboard": "VIC",
+          "description": "Los equipos de las cuatro escuelas de Sant Rugat se unieron para formar el Victoria. Hoy es uno de los favoritos al título cada temporada.",
+          "topPlayers": [
+            "Diana (10) - Delantero",
+            "Lali (1) - Arquero",
+            "Ana (8) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Victoria Football Club",
+          "shortName": "Victoria",
+          "scoreboard": "VIC",
+          "description": "The four school teams in Sant Rugat joined forces to form Victoria. These days the club is among the favourites for the title every season.",
+          "topPlayers": [
+            "Diana (10) - Forward",
+            "Lali (1) - Goalkeeper",
+            "Ana (8) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Football Club Victoire",
+          "shortName": "Victoire",
+          "scoreboard": "VIC",
+          "description": "Les équipes des quatre écoles de Sant Rugat se sont unies pour former le FC Victoire. Aujourd’hui, le club fait partie des favoris pour le titre chaque saison.",
+          "topPlayers": [
+            "Diana (10) - Attaquant",
+            "Lali (1) - Gardien",
+            "Ana (8) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "胜利足球俱乐部",
+          "shortName": "胜利足球",
+          "scoreboard": "胜利",
+          "description": "Sant Rugat 四所学校的球队合并成立了胜利足球俱乐部。如今，球队每个赛季都是夺冠热门。",
+          "topPlayers": [
+            "Diana (10) - 前锋",
+            "Lali (1) - 门将",
+            "Ana (8) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isard",
+      "colors": {
+        "primary": "#1F5A43",
+        "secondary": "#1E1E1E",
+        "tertiary": "#F4F5F0",
+        "TagBackgroundColor": "#1F5A43",
+        "TagTextColor": "#F4F5F0"
+      },
+      "rivalIds": [
+        "guilla",
+        "farga"
+      ],
+      "derbyRivalIds": [
+        "guilla",
+        "farga"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Isard Futbol Club",
+          "shortName": "Isard FC",
+          "scoreboard": "IFC",
+          "description": "Diuen que, en veure el desgavell al camp, mossèn Víctor va renyar els nens de la parròquia de Sert. Des d’aleshores els deia amb afecte «el meu ramat d’isards».",
+          "topPlayers": [
+            "Jaakko (9) - Davanter",
+            "Samuli (8) - Migcampista",
+            "Artem (10) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Peñalta Fútbol Club",
+          "shortName": "Peñalta FC",
+          "scoreboard": "PFC",
+          "description": "Cuentan que, al ver el caos en el campo, el padre Víctor regañó a los niños de la parroquia de Sert. Desde entonces los llamaba con cariño «mi rebaño de rebecos».",
+          "topPlayers": [
+            "Jaakko (9) - Delantero",
+            "Samuli (8) - Centrocampista",
+            "Artem (10) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Highfell Wanderers",
+          "shortName": "Highfell",
+          "scoreboard": "HFW",
+          "description": "Legend has it that Father Víctor once scolded the children of Sert parish for the chaos on the pitch. From then on, he fondly called them “my herd of chamois”.",
+          "topPlayers": [
+            "Jaakko (9) - Forward",
+            "Samuli (8) - Midfielder",
+            "Artem (10) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Sporting Montagnard",
+          "shortName": "Montagnard",
+          "scoreboard": "SMO",
+          "description": "On raconte qu’un jour, devant le désordre sur le terrain, le père Víctor a grondé les enfants de la paroisse de Sert. Depuis, il les appelait affectueusement « mon troupeau d’isards ».",
+          "topPlayers": [
+            "Jaakko (9) - Attaquant",
+            "Samuli (8) - Milieu",
+            "Artem (10) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "岩羊足球俱乐部",
+          "shortName": "岩羊足球",
+          "scoreboard": "岩羊",
+          "description": "据说，Víctor 神父有一次看到球场上乱成一团，便训了 Sert 教区的孩子们一顿。从那以后，他亲切地称他们为“我的一群小岩羊”。",
+          "topPlayers": [
+            "Jaakko (9) - 前锋",
+            "Samuli (8) - 中场球员",
+            "Artem (10) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "nautic",
+      "colors": {
+        "primary": "#000080",
+        "secondary": "#FFFFFF",
+        "tertiary": "#FCDD6C",
+        "TagBackgroundColor": "#000080",
+        "TagTextColor": "#FCDD6C"
+      },
+      "rivalIds": [
+        "pescador",
+        "dosfars",
+        "victoria"
+      ],
+      "derbyRivalIds": [
+        "pescador",
+        "dosfars",
+        "victoria"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Nàutic",
+          "shortName": "Club Nàutic",
+          "scoreboard": "NAU",
+          "description": "A Sant Pau, a la desembocadura del Llobregut, l’equip de futbol del Nàutic té fama d’elitista, tot i que hi juguen nens i nenes de totes les escoles del poble.",
+          "topPlayers": [
+            "Dias (4) - Defensa",
+            "Noa (7) - Migcampista",
+            "Erik (5) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Club Náutico",
+          "shortName": "Club Náutico",
+          "scoreboard": "NAU",
+          "description": "En Sant Pau, en la desembocadura del Llobregut, el equipo de fútbol del Náutico tiene fama de elitista, aunque en él juegan niños y niñas de todas las escuelas del pueblo.",
+          "topPlayers": [
+            "Dias (4) - Defensa",
+            "Noa (7) - Centrocampista",
+            "Erik (5) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Whiteshore Football Club",
+          "shortName": "Whiteshore",
+          "scoreboard": "WFC",
+          "description": "At the mouth of the Llobregut in Sant Pau, the yacht club’s football team has a reputation for being elitist, yet children from every local school play for it.",
+          "topPlayers": [
+            "Dias (4) - Defender",
+            "Noa (7) - Midfielder",
+            "Erik (5) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Club Nautique",
+          "shortName": "Club Nautique",
+          "scoreboard": "NAU",
+          "description": "À Sant Pau, à l’embouchure du Llobregut, l’équipe de football du Club Nautique a la réputation d’être élitiste. Pourtant, des filles et des garçons de toutes les écoles du village y jouent.",
+          "topPlayers": [
+            "Dias (4) - Défenseur",
+            "Noa (7) - Milieu",
+            "Erik (5) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "游艇俱乐部",
+          "shortName": "游艇会",
+          "scoreboard": "游艇",
+          "description": "在 Llobregut 河口的 Sant Pau，游艇会的足球队常被说成是精英圈子，其实镇上每所学校都有男孩和女孩在这里踢球。",
+          "topPlayers": [
+            "Dias (4) - 后卫",
+            "Noa (7) - 中场球员",
+            "Erik (5) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vapor",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#FFFFFF",
+        "tertiary": "#EC1A1A",
+        "TagBackgroundColor": "#000000",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "miners",
+        "NouVapor"
+      ],
+      "derbyRivalIds": [
+        "miners",
+        "NouVapor"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Esportiu Vapor",
+          "shortName": "Vapor",
+          "scoreboard": "VAP",
+          "description": "Els obrers de la primera fàbrica tèxtil de Borga van fundar el club. El carbó de Foguls alimentava la màquina de vapor que li va donar nom.",
+          "topPlayers": [
+            "Demba (9) - Migcampista",
+            "Fàtima (8) - Migcampista",
+            "Martí (4) - Defensa"
+          ]
+        },
+        "es": {
+          "fullName": "Club Deportivo Vapor",
+          "shortName": "Vapor",
+          "scoreboard": "VAP",
+          "description": "Los obreros de la primera fábrica textil de Borga fundaron el club. El carbón de Foguls alimentaba la máquina de vapor que le dio nombre.",
+          "topPlayers": [
+            "Demba (9) - Centrocampista",
+            "Fàtima (8) - Centrocampista",
+            "Martí (4) - Defensa"
+          ]
+        },
+        "en": {
+          "fullName": "Steamworks Athletic",
+          "shortName": "Steamworks",
+          "scoreboard": "STA",
+          "description": "Workers at the first textile mill in Borga founded the club. Coal from Foguls powered the steam engine that gave the club its name.",
+          "topPlayers": [
+            "Demba (9) - Midfielder",
+            "Fàtima (8) - Midfielder",
+            "Martí (4) - Defender"
+          ]
+        },
+        "fr": {
+          "fullName": "Union Sportive Textile",
+          "shortName": "Textile",
+          "scoreboard": "UST",
+          "description": "Les ouvriers de la première usine textile de Borga ont fondé le club. Le charbon de Foguls alimentait la machine à vapeur qui lui a donné son nom.",
+          "topPlayers": [
+            "Demba (9) - Milieu",
+            "Fàtima (8) - Milieu",
+            "Martí (4) - Défenseur"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "纺织体育俱乐部",
+          "shortName": "纺织体育",
+          "scoreboard": "纺织",
+          "description": "Borga 第一家纺织厂的工人创办了这家俱乐部。厂里的蒸汽机烧的是 Foguls 的煤，俱乐部最初的名字就来自这台蒸汽机。",
+          "topPlayers": [
+            "Demba (9) - 中场球员",
+            "Fàtima (8) - 中场球员",
+            "Martí (4) - 后卫"
+          ]
+        }
+      }
+    },
+    {
+      "id": "NouVapor",
+      "colors": {
+        "primary": "#253E78",
+        "secondary": "#FFFFFF",
+        "tertiary": "#000000",
+        "TagBackgroundColor": "#253E78",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "vapor",
+        "comerc",
+        "progres"
+      ],
+      "derbyRivalIds": [
+        "vapor",
+        "comerc",
+        "progres"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Nou Vapor Futbol Club",
+          "shortName": "Nou Vapor",
+          "scoreboard": "NOU",
+          "description": "Un magnat del tèxtil de Borga va fundar el Nou Vapor per guanyar influència. Va encendre la polèmica en oferir diners als millors jugadors del Vapor.",
+          "topPlayers": [
+            "Lupe (10) - Migcampista",
+            "Arish (2) - Defensa",
+            "Leo (11) - Davanter"
+          ]
+        },
+        "es": {
+          "fullName": "Nuevo Vapor Club de Fútbol",
+          "shortName": "Nuevo Vapor",
+          "scoreboard": "NVP",
+          "description": "Un magnate textil de Borga fundó el Nuevo Vapor para ganar influencia. Desató la polémica al ofrecer dinero a los mejores jugadores del Vapor.",
+          "topPlayers": [
+            "Lupe (10) - Centrocampista",
+            "Arish (2) - Defensa",
+            "Leo (11) - Delantero"
+          ]
+        },
+        "en": {
+          "fullName": "New Steamworks Football Club",
+          "shortName": "New Steamworks",
+          "scoreboard": "NEW",
+          "description": "A textile magnate in Borga founded New Steamworks to extend his influence. He caused an uproar by offering money to the best players at Steamworks.",
+          "topPlayers": [
+            "Lupe (10) - Midfielder",
+            "Arish (2) - Defender",
+            "Leo (11) - Forward"
+          ]
+        },
+        "fr": {
+          "fullName": "Nouveau Textile Club Sportif",
+          "shortName": "Nouveau Textile",
+          "scoreboard": "NTX",
+          "description": "Un magnat du textile de Borga a fondé le Nouveau Textile pour étendre son influence. Il a fait scandale en proposant de l’argent aux meilleurs joueurs de l’Union Sportive Textile.",
+          "topPlayers": [
+            "Lupe (10) - Milieu",
+            "Arish (2) - Défenseur",
+            "Leo (11) - Attaquant"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "新纺织足球俱乐部",
+          "shortName": "新纺织",
+          "scoreboard": "新纺",
+          "description": "Borga 的一位纺织业大亨为了扩大影响力，创办了新纺织足球俱乐部。他开出重金招揽纺织体育的顶尖球员，引发了轩然大波。",
+          "topPlayers": [
+            "Lupe (10) - 中场球员",
+            "Arish (2) - 后卫",
+            "Leo (11) - 前锋"
+          ]
+        }
+      }
+    },
+    {
+      "id": "progres",
+      "colors": {
+        "primary": "#CC0000",
+        "secondary": "#FFFFFF",
+        "tertiary": "#000000",
+        "TagBackgroundColor": "#CB0000",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "comerc",
+        "victoria",
+        "NouVapor"
+      ],
+      "derbyRivalIds": [
+        "comerc",
+        "victoria",
+        "NouVapor"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Unió Esportiva el Progrés",
+          "shortName": "Progrés",
+          "scoreboard": "PRO",
+          "description": "A l’est de Terradell, el Progrés representa un barri de classe mitjana on abans vivien els treballadors de la indústria de l’automòbil i del metall.",
+          "topPlayers": [
+            "Ernest (9) - Migcampista",
+            "Pepus (4) - Migcampista",
+            "Rosa (8) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Unión Deportiva el Progreso",
+          "shortName": "Progreso",
+          "scoreboard": "PRO",
+          "description": "Al este de Terradell, el Progreso representa a un barrio hoy de clase media donde antes vivían los obreros de la industria del automóvil y del metal.",
+          "topPlayers": [
+            "Ernest (9) - Centrocampista",
+            "Pepus (4) - Centrocampista",
+            "Rosa (8) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Redbridge United",
+          "shortName": "Redbridge",
+          "scoreboard": "RED",
+          "description": "In eastern Terradell, the club represents a district once home to car factory workers and metalworkers. Today it’s a middle-class neighbourhood.",
+          "topPlayers": [
+            "Ernest (9) - Midfielder",
+            "Pepus (4) - Midfielder",
+            "Rosa (8) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Union Sportive du Progrès",
+          "shortName": "Progrès",
+          "scoreboard": "PRO",
+          "description": "À l’est de Terradell, le Progrès représente un quartier de classe moyenne où vivaient autrefois les ouvriers de l’automobile et de la métallurgie.",
+          "topPlayers": [
+            "Ernest (9) - Milieu",
+            "Pepus (4) - Milieu",
+            "Rosa (8) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "进步体育协会",
+          "shortName": "进步体协",
+          "scoreboard": "进步",
+          "description": "进步体协代表 Terradell 东部的一个街区。这里曾是汽车和冶金工人的聚居地，如今居民以中产家庭为主。",
+          "topPlayers": [
+            "Ernest (9) - 中场球员",
+            "Pepus (4) - 中场球员",
+            "Rosa (8) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "comerc",
+      "colors": {
+        "primary": "#6B1D2F",
+        "secondary": "#1B263B",
+        "tertiary": "#D4AF37",
+        "TagBackgroundColor": "#6B1D2F",
+        "TagTextColor": "#D4AF37"
+      },
+      "rivalIds": [
+        "progres",
+        "traginers",
+        "victoria",
+        "NouVapor"
+      ],
+      "derbyRivalIds": [
+        "progres",
+        "traginers",
+        "victoria",
+        "NouVapor"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Esportiu el Comerç",
+          "shortName": "CE Comerç",
+          "scoreboard": "CEC",
+          "description": "Els fills dels botiguers del nucli antic de Terradell van batejar el club en honor de les seves famílies, que els havien aconseguit un solar per jugar-hi.",
+          "topPlayers": [
+            "Desvalls (3) - Defensa",
+            "Nijs (1) - Porter",
+            "Torralba (9) - Davanter"
+          ]
+        },
+        "es": {
+          "fullName": "Club Deportivo el Comercio",
+          "shortName": "CD Comercio",
+          "scoreboard": "CDC",
+          "description": "Los hijos de los comerciantes del casco antiguo de Terradell bautizaron al club en honor a sus familias, que les habían conseguido un solar donde jugar.",
+          "topPlayers": [
+            "Desvalls (3) - Defensa",
+            "Nijs (1) - Arquero",
+            "Torralba (9) - Delantero"
+          ]
+        },
+        "en": {
+          "fullName": "Guildhall Sporting Club",
+          "shortName": "Guildhall SC",
+          "scoreboard": "GSC",
+          "description": "The children of shopkeepers in Terradell’s old town named the club in honour of their families, who had secured a patch of land for them to play on.",
+          "topPlayers": [
+            "Desvalls (3) - Defender",
+            "Nijs (1) - Goalkeeper",
+            "Torralba (9) - Forward"
+          ]
+        },
+        "fr": {
+          "fullName": "Racing des Halles",
+          "shortName": "Racing H",
+          "scoreboard": "RHA",
+          "description": "Les commerçants de la vieille ville de Terradell ont trouvé un terrain où leurs enfants pouvaient jouer. Pour leur rendre hommage, les enfants ont donné au club un nom qui évoque le commerce.",
+          "topPlayers": [
+            "Desvalls (3) - Défenseur",
+            "Nijs (1) - Gardien",
+            "Torralba (9) - Attaquant"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "商会体育俱乐部",
+          "shortName": "商会体育",
+          "scoreboard": "商会",
+          "description": "Terradell 老城的店主们为孩子找来了一块踢球的空地。孩子们便以商业为俱乐部命名，向家人致敬。",
+          "topPlayers": [
+            "Desvalls (3) - 后卫",
+            "Nijs (1) - 门将",
+            "Torralba (9) - 前锋"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pescador",
+      "colors": {
+        "primary": "#1C4D71",
+        "secondary": "#FFFFFF",
+        "tertiary": "#E02929",
+        "TagBackgroundColor": "#1C4D71",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "nautic",
+        "dosfars"
+      ],
+      "derbyRivalIds": [
+        "nautic",
+        "dosfars"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Esportiu Pescador",
+          "shortName": "CE Pescador",
+          "scoreboard": "CEP",
+          "description": "A Blunes, a la desembocadura del riu, el club va néixer al barri on tradicionalment vivien les famílies de pescadors.",
+          "topPlayers": [
+            "Feliu (8) - Migcampista",
+            "Arjau (5) - Defensa",
+            "Muntaner (4) - Defensa"
+          ]
+        },
+        "es": {
+          "fullName": "Club Deportivo Pescador",
+          "shortName": "CD Pescador",
+          "scoreboard": "CEP",
+          "description": "En Blunes, en la desembocadura del río, el club nació en el barrio donde tradicionalmente vivían las familias de pescadores.",
+          "topPlayers": [
+            "Feliu (8) - Centrocampista",
+            "Arjau (5) - Defensa",
+            "Muntaner (4) - Defensa"
+          ]
+        },
+        "en": {
+          "fullName": "Trawlermen Athletic",
+          "shortName": "Trawlermen",
+          "scoreboard": "TRA",
+          "description": "The club was born at the mouth of the river in Blunes, in the neighbourhood where fishing families had lived for generations.",
+          "topPlayers": [
+            "Feliu (8) - Midfielder",
+            "Arjau (5) - Defender",
+            "Muntaner (4) - Defender"
+          ]
+        },
+        "fr": {
+          "fullName": "Club Sportif Pêcheur",
+          "shortName": "CS Pêcheur",
+          "scoreboard": "CSP",
+          "description": "À Blunes, à l’embouchure du fleuve, le club a vu le jour dans le quartier où vivaient depuis des générations les familles de pêcheurs.",
+          "topPlayers": [
+            "Feliu (8) - Milieu",
+            "Arjau (5) - Défenseur",
+            "Muntaner (4) - Défenseur"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "渔夫体育俱乐部",
+          "shortName": "渔夫体育",
+          "scoreboard": "渔夫",
+          "description": "在河口小镇 Blunes，俱乐部诞生于渔民世代聚居的街区。",
+          "topPlayers": [
+            "Feliu (8) - 中场球员",
+            "Arjau (5) - 后卫",
+            "Muntaner (4) - 后卫"
+          ]
+        }
+      }
+    },
+    {
+      "id": "traginers",
+      "colors": {
+        "primary": "#0096FF",
+        "secondary": "#FFFFFF",
+        "tertiary": "#D51900",
+        "TagBackgroundColor": "#0096FF",
+        "TagTextColor": "#FFFFFF"
+      },
+      "rivalIds": [
+        "guilla",
+        "comerc"
+      ],
+      "derbyRivalIds": [
+        "guilla",
+        "comerc"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Unió Esportiva Traginers",
+          "shortName": "Traginers",
+          "scoreboard": "TRA",
+          "description": "Gasala era lloc de pas de comerciants i traginers entre la plana i la ciutat. Al Casino del poble va néixer un club que aplegava gent de tota mena.",
+          "topPlayers": [
+            "Genís (6) - Migcampista",
+            "Jan (1) - Porter",
+            "Mariona (8) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Unión Deportiva Arrieros",
+          "shortName": "Arrieros",
+          "scoreboard": "ARR",
+          "description": "Gasala era lugar de paso de comerciantes y arrieros entre la llanura y la ciudad. En el Casino del pueblo nació un club que reunía a gente de toda condición.",
+          "topPlayers": [
+            "Genís (6) - Centrocampista",
+            "Jan (1) - Arquero",
+            "Mariona (8) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Bargees Athletic",
+          "shortName": "Bargees",
+          "scoreboard": "BAT",
+          "description": "Gasala was a stop for merchants and carters between the plain and the city. People from all walks of life came together at the village social club to form the team.",
+          "topPlayers": [
+            "Genís (6) - Midfielder",
+            "Jan (1) - Goalkeeper",
+            "Mariona (8) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Club Sportif Roulier",
+          "shortName": "Roulier",
+          "scoreboard": "ROU",
+          "description": "Entre la plaine et la ville, Gasala était une étape pour les marchands et les muletiers. C’est au cercle du village, le Casino, qu’est né ce club qui réunissait des gens de tous horizons.",
+          "topPlayers": [
+            "Genís (6) - Milieu",
+            "Jan (1) - Gardien",
+            "Mariona (8) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "马帮体育协会",
+          "shortName": "马帮体协",
+          "scoreboard": "马帮",
+          "description": "Gasala 曾是商人和赶骡人往来于平原与城市之间的歇脚地。球队诞生于村里的社交会所 Casino，汇聚了各行各业的人。",
+          "topPlayers": [
+            "Genís (6) - 中场球员",
+            "Jan (1) - 门将",
+            "Mariona (8) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "farga",
+      "colors": {
+        "primary": "#8E1F1F",
+        "secondary": "#111111",
+        "tertiary": "#F3F1EA",
+        "TagBackgroundColor": "#8E1F1F",
+        "TagTextColor": "#F3F1EA"
+      },
+      "rivalIds": [
+        "isard",
+        "miners",
+        "guilla"
+      ],
+      "derbyRivalIds": [
+        "isard",
+        "miners",
+        "guilla"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club Esportiu la Farga",
+          "shortName": "CE Farga",
+          "scoreboard": "FGA",
+          "description": "Els aprenents dels tallers de Rapull van fundar el club al bar del poble. El mestre els va suggerir el nom de la farga, documentada ja al segle X.",
+          "topPlayers": [
+            "Alan (9) - Davanter",
+            "Llordà (4) - Defensa",
+            "Vicenç (10) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Club Deportivo la Forja",
+          "shortName": "CD Forja",
+          "scoreboard": "FRJ",
+          "description": "Los aprendices de los talleres de Rapull fundaron el club en el bar del pueblo. El maestro les sugirió el nombre de la forja, documentada ya en el siglo X.",
+          "topPlayers": [
+            "Alan (9) - Delantero",
+            "Llordà (4) - Defensa",
+            "Vicenç (10) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Blackforge Rangers",
+          "shortName": "Blackforge",
+          "scoreboard": "BKR",
+          "description": "Workshop apprentices founded the club in the village bar in Rapull. The local teacher suggested naming it after the forge, already mentioned in the 10th century.",
+          "topPlayers": [
+            "Alan (9) - Forward",
+            "Llordà (4) - Defender",
+            "Vicenç (10) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Stade Forge-Noire",
+          "shortName": "Forge-Noire",
+          "scoreboard": "SFN",
+          "description": "Les apprentis des ateliers de Rapull ont fondé le club au café du village. L’instituteur leur a suggéré le nom de la forge, déjà mentionnée dans des écrits du Xe siècle.",
+          "topPlayers": [
+            "Alan (9) - Attaquant",
+            "Llordà (4) - Défenseur",
+            "Vicenç (10) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "铁匠铺体育俱乐部",
+          "shortName": "铁匠铺体育",
+          "scoreboard": "铁匠",
+          "description": "Rapull 各家工坊的学徒在村里的酒吧创办了俱乐部。村里的老师建议用当地铁匠铺的名字为俱乐部命名，这家铁匠铺早在10世纪就见于文献。",
+          "topPlayers": [
+            "Alan (9) - 前锋",
+            "Llordà (4) - 后卫",
+            "Vicenç (10) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vilaponent",
+      "colors": {
+        "primary": "#F9E957",
+        "secondary": "#93664B",
+        "tertiary": "#FFFFFF",
+        "TagBackgroundColor": "#F9E957",
+        "TagTextColor": "#93664B"
+      },
+      "rivalIds": [
+        "olivera"
+      ],
+      "derbyRivalIds": [
+        "olivera"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Vilaponent Club de Futbol",
+          "shortName": "Vilaponent",
+          "scoreboard": "VIL",
+          "description": "A Vilaponent, molts temporers han fet arrels entre camps de cereals i fruiters. La vella rivalitat amb l’Olivera va més enllà del futbol.",
+          "topPlayers": [
+            "Queralt (8) - Migcampista",
+            "Pablo (10) - Migcampista",
+            "Guiu (5) - Migcampista"
+          ]
+        },
+        "es": {
+          "fullName": "Villaponiente Club de Fútbol",
+          "shortName": "Villaponiente",
+          "scoreboard": "VIL",
+          "description": "En Vilaponent, muchos temporeros han echado raíces entre campos de cereales y frutales. La vieja rivalidad con el Olivo va más allá del fútbol.",
+          "topPlayers": [
+            "Queralt (8) - Centrocampista",
+            "Pablo (10) - Centrocampista",
+            "Guiu (5) - Centrocampista"
+          ]
+        },
+        "en": {
+          "fullName": "Goldfield Town",
+          "shortName": "Goldfield",
+          "scoreboard": "GOT",
+          "description": "In Vilaponent, many seasonal workers have put down roots among the grain fields and orchards. The age-old rivalry with Greenvale Rovers goes beyond football.",
+          "topPlayers": [
+            "Queralt (8) - Midfielder",
+            "Pablo (10) - Midfielder",
+            "Guiu (5) - Midfielder"
+          ]
+        },
+        "fr": {
+          "fullName": "Olympique Valdoré",
+          "shortName": "O Valdoré",
+          "scoreboard": "OLV",
+          "description": "À Vilaponent, de nombreux saisonniers ont pris racine entre les champs de céréales et les vergers. La rivalité de longue date avec le FC Olivier dépasse le cadre du football.",
+          "topPlayers": [
+            "Queralt (8) - Milieu",
+            "Pablo (10) - Milieu",
+            "Guiu (5) - Milieu"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "金穗足球俱乐部",
+          "shortName": "金穗足球",
+          "scoreboard": "金穗",
+          "description": "在 Vilaponent，许多季节工在谷田和果园之间扎下了根。球队与绿谷足球的宿怨由来已久，远远超出了足球的范畴。",
+          "topPlayers": [
+            "Queralt (8) - 中场球员",
+            "Pablo (10) - 中场球员",
+            "Guiu (5) - 中场球员"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dosfars",
+      "colors": {
+        "primary": "#00205B",
+        "secondary": "#FFCC00",
+        "tertiary": "#FFFFFF",
+        "TagBackgroundColor": "#00205B",
+        "TagTextColor": "#FFCC00"
+      },
+      "rivalIds": [
+        "pescador",
+        "nautic"
+      ],
+      "derbyRivalIds": [
+        "pescador",
+        "nautic"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Dos Fars Club de Futbol",
+          "shortName": "Dos Fars CF",
+          "scoreboard": "DFC",
+          "description": "Dos fars avisen els navegants dels penya-segats a banda i banda del golf de Colelles. Són els que donen nom a l’equip d’aquest antic poble de pescadors.",
+          "topPlayers": [
+            "Assa (6) - Migcampista",
+            "Carminha (8) - Migcampista",
+            "Denis (1) - Porter"
+          ]
+        },
+        "es": {
+          "fullName": "Dos Faros Club de Fútbol",
+          "shortName": "Dos Faros CF",
+          "scoreboard": "DFC",
+          "description": "Dos faros advierten a los navegantes de los acantilados a ambos lados del golfo de Colelles. Dan nombre al equipo de este antiguo pueblo pesquero.",
+          "topPlayers": [
+            "Assa (6) - Centrocampista",
+            "Carminha (8) - Centrocampista",
+            "Denis (1) - Arquero"
+          ]
+        },
+        "en": {
+          "fullName": "Twin Beacons Football Club",
+          "shortName": "Twin Beacons FC",
+          "scoreboard": "TWB",
+          "description": "Two lighthouses warn sailors of the cliffs on either side of the bay of Colelles. They gave this former fishing village’s team its name.",
+          "topPlayers": [
+            "Assa (6) - Midfielder",
+            "Carminha (8) - Midfielder",
+            "Denis (1) - Goalkeeper"
+          ]
+        },
+        "fr": {
+          "fullName": "Deux Phares Football Club",
+          "shortName": "Deux Phares FC",
+          "scoreboard": "DPF",
+          "description": "De chaque côté du golfe de Colelles, deux phares signalent les falaises aux marins. Ils ont donné leur nom à l’équipe de cet ancien village de pêcheurs.",
+          "topPlayers": [
+            "Assa (6) - Milieu",
+            "Carminha (8) - Milieu",
+            "Denis (1) - Gardien"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "双灯塔足球俱乐部",
+          "shortName": "双灯塔足球",
+          "scoreboard": "双灯",
+          "description": "Colelles 湾两侧各有一座灯塔，提醒过往船只留意峭壁。这座昔日渔村的球队便以这两座灯塔命名。",
+          "topPlayers": [
+            "Assa (6) - 中场球员",
+            "Carminha (8) - 中场球员",
+            "Denis (1) - 门将"
+          ]
+        }
+      }
+    },
+    {
+      "id": "politecnic",
+      "colors": {
+        "primary": "#FF0000",
+        "secondary": "#000000",
+        "tertiary": "#FFFFFF",
+        "TagBackgroundColor": "#FF0000",
+        "TagTextColor": "#000000"
+      },
+      "rivalIds": [
+        "victoria"
+      ],
+      "derbyRivalIds": [
+        "victoria"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Institut Politècnic",
+          "shortName": "Politècnic",
+          "scoreboard": "POL",
+          "description": "L’institut tecnològic de Terradell és conegut per l’excel·lència dels seus alumnes. D’entre els molts equips de l’institut, el de futbol destaca pels seus èxits.",
+          "topPlayers": [
+            "Izan (10) - Davanter",
+            "Eli (8) - Migcampista",
+            "Lluis (1) - Porter"
+          ]
+        },
+        "es": {
+          "fullName": "Instituto Politécnico",
+          "shortName": "Politécnico",
+          "scoreboard": "POL",
+          "description": "El instituto tecnológico de Terradell es famoso por la excelencia de sus alumnos. Entre sus muchos equipos deportivos, el de fútbol destaca por sus éxitos.",
+          "topPlayers": [
+            "Izan (10) - Delantero",
+            "Eli (8) - Centrocampista",
+            "Lluis (1) - Arquero"
+          ]
+        },
+        "en": {
+          "fullName": "Polytechnic Institute",
+          "shortName": "Polytechnic",
+          "scoreboard": "POL",
+          "description": "Terradell’s institute of technology is renowned for its outstanding students. Of its many sports teams, the football side stands out for its success.",
+          "topPlayers": [
+            "Izan (10) - Forward",
+            "Eli (8) - Midfielder",
+            "Lluis (1) - Goalkeeper"
+          ]
+        },
+        "fr": {
+          "fullName": "Institut Polytechnique",
+          "shortName": "Polytechnique",
+          "scoreboard": "POL",
+          "description": "L’institut de technologie de Terradell est réputé pour l’excellence de ses élèves. Parmi ses nombreuses équipes sportives, celle de football se distingue par son palmarès.",
+          "topPlayers": [
+            "Izan (10) - Attaquant",
+            "Eli (8) - Milieu",
+            "Lluis (1) - Gardien"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "理工学院",
+          "shortName": "理工",
+          "scoreboard": "理工",
+          "description": "Terradell 理工学院以学生的优异表现闻名。在学院众多的运动队中，足球队的战绩尤为出色。",
+          "topPlayers": [
+            "Izan (10) - 前锋",
+            "Eli (8) - 中场球员",
+            "Lluis (1) - 门将"
+          ]
+        }
+      }
+    },
+    {
+      "id": "guilla",
+      "colors": {
+        "primary": "#ED960B",
+        "secondary": "#000000",
+        "tertiary": "#FFFFFF",
+        "TagBackgroundColor": "#ED960B",
+        "TagTextColor": "#000000"
+      },
+      "rivalIds": [
+        "isard",
+        "farga",
+        "traginers"
+      ],
+      "derbyRivalIds": [
+        "isard",
+        "farga",
+        "traginers"
+      ],
+      "locales": {
+        "ca": {
+          "fullName": "Club de Futbol la Guilla",
+          "shortName": "CF Guilla",
+          "scoreboard": "CFG",
+          "description": "Els escoltes d’Osoralm d'Arúcies van descobrir el futbol als Pirineus. Qui els va ensenyar a jugar? Segons la versió, uns escoltes suïssos o un viatger hongarès.",
+          "topPlayers": [
+            "Hilari (8) - Migcampista",
+            "Quirze (4) - Defensa",
+            "Julita (1) - Porter"
+          ]
+        },
+        "es": {
+          "fullName": "Club de Fútbol Zorrera",
+          "shortName": "CF Zorrera",
+          "scoreboard": "CFZ",
+          "description": "Los scouts de Osoralm d'Arúcies descubrieron el fútbol en los Pirineos. ¿Quién les enseñó a jugar? Unos dicen que fueron unos scouts suizos y otros, un viajero húngaro.",
+          "topPlayers": [
+            "Hilari (8) - Centrocampista",
+            "Quirze (4) - Defensa",
+            "Julita (1) - Arquero"
+          ]
+        },
+        "en": {
+          "fullName": "Foxwood United",
+          "shortName": "Foxwood",
+          "scoreboard": "FOX",
+          "description": "The scouts of Osoralm d'Arúcies discovered football in the Pyrenees. Who taught them to play? Some say Swiss scouts, others a Hungarian traveller.",
+          "topPlayers": [
+            "Hilari (8) - Midfielder",
+            "Quirze (4) - Defender",
+            "Julita (1) - Goalkeeper"
+          ]
+        },
+        "fr": {
+          "fullName": "Sporting des Hauts-Bois",
+          "shortName": "Hauts-Bois",
+          "scoreboard": "SHB",
+          "description": "Les scouts d’Osoralm d'Arúcies ont découvert le football dans les Pyrénées. Qui leur a appris à jouer ? Selon les versions, des scouts suisses ou un voyageur hongrois.",
+          "topPlayers": [
+            "Hilari (8) - Milieu",
+            "Quirze (4) - Défenseur",
+            "Julita (1) - Gardien"
+          ]
+        },
+        "zh-CN": {
+          "fullName": "赤狐足球俱乐部",
+          "shortName": "赤狐足球",
+          "scoreboard": "赤狐",
+          "description": "Osoralm d'Arúcies 的童子军在比利牛斯山初次接触了足球。是谁教他们踢球的？有人说是瑞士童子军，也有人说是一位匈牙利旅人。",
+          "topPlayers": [
+            "Hilari (8) - 中场球员",
+            "Quirze (4) - 后卫",
+            "Julita (1) - 门将"
+          ]
+        }
+      }
+    }
+  ]
+}
