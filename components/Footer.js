@@ -19,6 +19,7 @@ export default function Footer() {
   }
 
   return (
+    <>
     <footer className={styles.footer}>
       <a className={styles.newsletter} href={t('shareNewsletter')} target='_blank' rel="noopener noreferrer">
         Newsletter
@@ -51,5 +52,7 @@ export default function Footer() {
         <FaDiscord fontSize={25} color={"white"} />
       </a>
     </footer>
+    <p className={styles.aiDisclosure}>{t('aiTranslationsNotice')}</p>
+    </>
   );
 }
